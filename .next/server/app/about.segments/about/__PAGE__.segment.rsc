@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-4af1453abe7ff604.js"
+3:"static/chunks/app/layout-5efb163379df9717.js"
+4:I[5954,["500","$2","177","$3"],"StoreProvider"]
+5:I[5099,["500","$2","177","$3"],"default"]
+6:I[7121,[],""]
+7:I[4581,[],""]
+e:"static/chunks/app/about/page-f644b0cccb7bb0a1.js"
+f:I[8500,["500","$2","220","$e"],""]
+10:I[484,[],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[484,[],"$14"]
+16:"MetadataBoundary"
+17:I[484,[],"$16"]
+:HL["/_next/static/css/d1d3e34a747ccbdf.css","style"]
+9:X
+c:X
+c:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","section",null,{"className":"about-hero","children":[["$","div",null,{"className":"eyebrow","children":"A BETTER WAY TO FIND THE EVERYDAY"}],["$","h1",null,{"children":"Shopping should feel simple."}],["$","p",null,{"children":"KBP brings useful finds and everyday favourites together in one welcoming place. Browse at your own pace and find something just right for you."}],["$","$Lf",null,{"className":"primary","href":"/shop","children":"EXPLORE THE SHOP"}]]}],["$","section",null,{"className":"section about-values","children":[["$","div",null,{"className":"section-head","children":[["$","h2",null,{"children":"Why shop with us"}],["$","p",null,{"children":"Little things that make a better shopping experience."}]]}],["$","div",null,{"className":"value-grid","children":[["$","article","Carefully picked",{"className":"value-card","children":[["$","span",null,{"className":"value-icon","aria-hidden":"true","children":"✦"}],["$","h3",null,{"children":"Carefully picked"}],["$","p",null,{"children":"A thoughtful collection of everyday essentials and fresh finds."}]]}],["$","article","Easy shopping",{"className":"value-card","children":[["$","span",null,{"className":"value-icon","aria-hidden":"true","children":"↗"}],["$","h3",null,{"children":"Easy shopping"}],["$","p",null,{"children":"Browse, add to your cart, and check out with a straightforward experience."}]]}],["$","article","Customer first",{"className":"value-card","children":[["$","span",null,{"className":"value-icon","aria-hidden":"true","children":"♡"}],["$","h3",null,{"children":"Customer first"}],["$","p",null,{"children":"Your details and delivery information stay close at hand in your profile."}]]}]]}]]}],["$","section",null,{"className":"banner","children":[["$","div",null,{"children":[["$","h2",null,{"children":"Ready to find something you love?"}],["$","p",null,{"children":"Browse our collection of everyday favourites."}]]}],["$","$Lf",null,{"className":"primary","href":"/shop","children":"SHOP NOW"}]]}]]}],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
+a:[["children",{"s":"about","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/d1d3e34a747ccbdf.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Why Us | KBP"}],["$","meta","1",{"name":"description","content":"Learn what makes shopping with KBP simple and enjoyable."}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$9"}},"u":"$@19","b":"_2i26rDztsq8ZeYf2jlOo"}
+12:null
+9:300
+19:true
+9:C
+b:"$undefined"
+8:"$undefined"
+18:"$undefined"
+13:"$undefined"
