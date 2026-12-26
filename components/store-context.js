@@ -89,18 +89,14 @@ export function StoreProvider({ children }) {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
-            customerName: user.name,
-            customerEmail: user.email,
-            customerPhone: user.phone,
-            customerAddress: user.address,
-            productBought: item.product.name,
-            quantity: item.qty,
-            price: item.product.price,
-            totalPrice: item.product.price * item.qty,
+            customer: user?.name || "Guest",
+            items: cart,
+            subtotal: subtotal,
           }),
         });
+
         if (!response.ok) {
-          throw new Error(`Order request failed (${response.status}).`);
+          throw new Error("Could not save your order. Please try again.");
         }
       }
       setCart([]);
