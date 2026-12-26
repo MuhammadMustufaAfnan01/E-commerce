@@ -83,22 +83,21 @@ export function StoreProvider({ children }) {
       return;
     }
 
-    try {
-      for (const item of cartItems) {
-        const response = await fetch("/api/orders", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            customer: user?.name || "Guest",
-            items: cart,
-            subtotal: subtotal,
-          }),
-        });
+     try {
+      const response = await fetch("/api/orders", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          customer: user?.name || "Guest",
+          items: cartItems,
+          subtotal: subtotal,
+        }),
+      });
 
-        if (!response.ok) {
-          throw new Error("Could not save your order. Please try again.");
-        }
+      if (!response.ok) {
+        throw new Error("Could not save your order. Please try again.");
       }
+
       setCart([]);
       setCartOpen(false);
       setToast("Thanks! Your order has been saved.");
