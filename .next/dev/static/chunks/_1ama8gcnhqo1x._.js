@@ -126,18 +126,18 @@ function StoreProvider({ children }) {
     const [toast, setToast] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
         "StoreProvider.useEffect": ()=>{
-            const savedUser = window.localStorage.getItem("kbpUser");
+            const savedUser = window.localStorage.getItem("ZenoMartUser");
             if (!savedUser) return;
             try {
                 const parsedUser = JSON.parse(savedUser);
                 if (parsedUser?.name && parsedUser?.email && parsedUser?.phone && parsedUser?.address) {
                     setUser(parsedUser);
                 } else {
-                    window.localStorage.removeItem("kbpUser");
+                    window.localStorage.removeItem("ZenoMartUser");
                 }
             } catch (error) {
-                window.localStorage.removeItem("kbpUser");
-                console.error("Could not read the saved KBP profile.", error);
+                window.localStorage.removeItem("ZenoMartUser");
+                console.error("Could not read the saved Zeno Mart profile.", error);
             }
         }
     }["StoreProvider.useEffect"], []);
@@ -319,7 +319,7 @@ function StoreShell({ children }) {
             setFormError("Please complete all fields.");
             return;
         }
-        window.localStorage.setItem("kbpUser", JSON.stringify(nextUser));
+        window.localStorage.setItem("ZenoMartUser", JSON.stringify(nextUser));
         setUser(nextUser);
         setFormError("");
         setLoginOpen(false);
@@ -332,7 +332,7 @@ function StoreShell({ children }) {
             return;
         }
         if (window.confirm(`Logged in as ${user.name}. Do you want to log out?`)) {
-            window.localStorage.removeItem("kbpUser");
+            window.localStorage.removeItem("ZenoMartUser");
             setUser(null);
         }
     }
@@ -351,7 +351,7 @@ function StoreShell({ children }) {
             phone: phone.trim(),
             address: address.trim()
         };
-        window.localStorage.setItem("kbpUser", JSON.stringify(updatedUser));
+        window.localStorage.setItem("ZenoMartUser", JSON.stringify(updatedUser));
         setUser(updatedUser);
         setToast("Settings saved!");
     }
@@ -378,13 +378,13 @@ function StoreShell({ children }) {
                                 className: "logo",
                                 href: "/",
                                 children: [
-                                    "KBP",
+                                    "Zeno Mart",
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         children: "."
                                     }, void 0, false, {
                                         fileName: "[project]/components/store-shell.js",
                                         lineNumber: 73,
-                                        columnNumber: 46
+                                        columnNumber: 52
                                     }, this)
                                 ]
                             }, void 0, true, {
@@ -506,13 +506,13 @@ function StoreShell({ children }) {
                         className: "logo",
                         href: "/",
                         children: [
-                            "KBP",
+                            "Zeno Mart",
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 children: "."
                             }, void 0, false, {
                                 fileName: "[project]/components/store-shell.js",
                                 lineNumber: 102,
-                                columnNumber: 44
+                                columnNumber: 50
                             }, this)
                         ]
                     }, void 0, true, {
@@ -521,7 +521,7 @@ function StoreShell({ children }) {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                        children: "© 2026 KBP Shop. All rights reserved."
+                        children: "© 2026 Zeno Mart. All rights reserved."
                     }, void 0, false, {
                         fileName: "[project]/components/store-shell.js",
                         lineNumber: 103,
@@ -568,7 +568,7 @@ function StoreShell({ children }) {
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         className: "sidebar-badge",
-                                        children: "KBP Member"
+                                        children: "Zeno Mart Member"
                                     }, void 0, false, {
                                         fileName: "[project]/components/store-shell.js",
                                         lineNumber: 112,

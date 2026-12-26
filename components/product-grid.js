@@ -52,9 +52,7 @@ export default function ProductGrid({ featured = false }) {
             </article>
           ))}
         </div>
-      ) : (
-        <p className="empty">No products found.</p>
-      )}
+      ) : (<p className="empty">No products found.</p>)}
     </>
   );
 }

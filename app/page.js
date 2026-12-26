@@ -6,7 +6,7 @@ export default function HomePage() {
     <main>
       <section className="hero" id="home">
         <div className="hero-copy">
-          <div className="eyebrow">THE AFNAN SHOP</div>
+          <div className="eyebrow">ZENO MART</div>
           <h1>Smart shopping.<br />Starts here.</h1>
           <p>
             Discover everyday essentials and fresh favourites, all in one

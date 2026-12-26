@@ -137,8 +137,8 @@ function ProductGrid({ featured = false }) {
                 children: "No products found."
             }, void 0, false, {
                 fileName: "[project]/components/product-grid.js",
-                lineNumber: 56,
-                columnNumber: 9
+                lineNumber: 55,
+                columnNumber: 12
             }, this)
         ]
     }, void 0, true, {

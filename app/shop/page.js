@@ -1,8 +1,8 @@
 import ProductGrid from "../../components/product-grid";
 
 export const metadata = {
-  title: "Shop | KBP",
-  description: "Browse baby care, fashion, and electronics at KBP Shop.",
+  title: "Shop | Zeno Mart",
+  description: "Browse baby care, fashion, and electronics at Zeno Mart.",
 };
 
 export default function ShopPage() {

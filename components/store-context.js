@@ -20,7 +20,7 @@ export function StoreProvider({ children }) {
   const [toast, setToast] = useState("");
 
   useEffect(() => {
-    const savedUser = window.localStorage.getItem("kbpUser");
+    const savedUser = window.localStorage.getItem("ZenoMartUser");
     if (!savedUser) return;
 
     try {
@@ -28,11 +28,11 @@ export function StoreProvider({ children }) {
       if (parsedUser?.name && parsedUser?.email && parsedUser?.phone && parsedUser?.address) {
         setUser(parsedUser);
       } else {
-        window.localStorage.removeItem("kbpUser");
+        window.localStorage.removeItem("ZenoMartUser");
       }
     } catch (error) {
-      window.localStorage.removeItem("kbpUser");
-      console.error("Could not read the saved KBP profile.", error);
+      window.localStorage.removeItem("ZenoMartUser");
+      console.error("Could not read the saved Zeno Mart profile.", error);
     }
   }, []);
 

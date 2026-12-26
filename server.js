@@ -11,7 +11,7 @@ const port = Number(process.env.PORT) || 3000;
 
 // Connect to MongoDB
 mongoose
-  .connect("mongodb://127.0.0.1:27017/kbp_store")
+  .connect("mongodb://127.0.0.1:27017/zeno_mart")
   .then(() => console.log("Connected to MongoDB"))
   .catch((err) => console.error("MongoDB connection error:", err));
 

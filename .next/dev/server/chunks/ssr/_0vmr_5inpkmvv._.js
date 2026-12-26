@@ -15,7 +15,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$store$2d$shell
 ;
 ;
 const metadata = {
-    title: "KBP Shop",
+    title: "Zeno Mart",
     description: "Everyday essentials and fresh favourites, all in one place."
 };
 function RootLayout({ children }) {
