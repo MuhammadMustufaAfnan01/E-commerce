@@ -1,0 +1,1 @@
+Multi-page full-stack e-commerce web application built with React, Next.js, and MongoDB. Features dynamic page routing, shopping cart state management, user authentication, and persistent order storage.
