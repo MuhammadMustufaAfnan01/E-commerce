@@ -30,7 +30,7 @@ export default function StoreShell({ children }) {
       setFormError("Please complete all fields.");
       return;
     }
-    window.localStorage.setItem("ZenoMartUser", JSON.stringify(nextUser));
+    window.localStorage.setItem("KarachiMartUser", JSON.stringify(nextUser));
     setUser(nextUser);
     setFormError("");
     setLoginOpen(false);
@@ -44,7 +44,7 @@ export default function StoreShell({ children }) {
       return;
     }
     if (window.confirm(`Logged in as ${user.name}. Do you want to log out?`)) {
-      window.localStorage.removeItem("ZenoMartUser");
+      window.localStorage.removeItem("KarachiMartUser");
       setUser(null);
     }
   }
@@ -60,7 +60,7 @@ export default function StoreShell({ children }) {
     const address = window.prompt("Update Address:", user.address);
     if (address === null) return;
     const updatedUser = { ...user, phone: phone.trim(), address: address.trim() };
-    window.localStorage.setItem("ZenoMartUser", JSON.stringify(updatedUser));
+    window.localStorage.setItem("KarachiMartUser", JSON.stringify(updatedUser));
     setUser(updatedUser);
     setToast("Settings saved!");
   }
@@ -70,7 +70,7 @@ export default function StoreShell({ children }) {
       <header className="site-header">
         <div className="header-left">
           <button className="three-dots-btn" type="button" aria-label="Open profile menu" onClick={() => setSidebarOpen(true)}>⋮</button>
-          <Link className="logo" href="/">Zeno Mart<span>.</span></Link>
+          <Link className="logo" href="/">Karachi Mart<span>.</span></Link>
         </div>
         <nav aria-label="Main navigation">
           <Link href="/">Home</Link>
@@ -99,8 +99,8 @@ export default function StoreShell({ children }) {
       {children}
 
       <footer>
-        <Link className="logo" href="/">Zeno Mart<span>.</span></Link>
-        <p>© 2026 Zeno Mart. All rights reserved.</p>
+        <Link className="logo" href="/">Karachi Mart<span>.</span></Link>
+        <p>© 2026 Karachi Mart. All rights reserved.</p>
       </footer>
 
       <div className={`sidebar-overlay${sidebarOpen ? " active" : ""}`} onClick={() => setSidebarOpen(false)} />
@@ -109,7 +109,7 @@ export default function StoreShell({ children }) {
           <div className="sidebar-avatar">{user ? initials(user.name) : "G"}</div>
           <div>
             <h3>{user?.name || "Guest"}</h3>
-            <span className="sidebar-badge">Zeno Mart Member</span>
+            <span className="sidebar-badge">Karachi Mart Member</span>
           </div>
           <button className="close-sidebar-btn" type="button" aria-label="Close profile menu" onClick={() => setSidebarOpen(false)}>×</button>
         </div>

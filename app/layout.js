@@ -3,7 +3,7 @@ import { StoreProvider } from "../components/store-context";
 import StoreShell from "../components/store-shell";
 
 export const metadata = {
-  title: "Zeno Mart",
+  title: "Karachi Mart",
   description: "Everyday essentials and fresh favourites, all in one place.",
 };
 

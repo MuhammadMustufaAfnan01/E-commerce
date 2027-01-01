@@ -13,7 +13,7 @@ app.prepare().then(() => {
   });
 
   server.listen(port, () => {
-    console.log(`Zeno Mart Shop running on http://localhost:${port}`);
+    console.log(`Karachi Mart Shop running on http://localhost:${port}`);
   });
 }).catch((error) => {
   console.error("Could not start the Next.js server.", error);

@@ -1,8 +1,8 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Why Us | Zeno Mart",
-  description: "Learn what makes shopping with Zeno Mart simple and enjoyable.",
+  title: "Why Us | Karachi Mart",
+  description: "Learn what makes shopping with Karachi Mart simple and enjoyable.",
 };
 
 const values = [
@@ -30,7 +30,7 @@ export default function AboutPage() {
         <div className="eyebrow">A BETTER WAY TO FIND THE EVERYDAY</div>
         <h1>Shopping should feel simple.</h1>
         <p>
-          Zeno Mart brings useful finds and everyday favourites together in one
+          Karachi Mart brings useful finds and everyday favourites together in one
           welcoming place. Browse at your own pace and find something just
           right for you.
         </p>
